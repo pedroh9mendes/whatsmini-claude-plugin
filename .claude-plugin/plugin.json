@@ -7,7 +7,8 @@
     "url": "https://whatsmini.aledrosistemas.com.br"
   },
   "homepage": "https://whatsmini.aledrosistemas.com.br",
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
   "documentationUrl": "https://whatsmini.aledrosistemas.com.br/support",
   "privacyPolicyUrl": "https://whatsmini.aledrosistemas.com.br/privacy",
   "termsOfServiceUrl": "https://whatsmini.aledrosistemas.com.br/terms",
