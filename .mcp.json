@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "whatsmini": {
+      "type": "http",
+      "url": "https://whatsmini.aledrosistemas.com.br/mcp"
+    }
+  }
+}
