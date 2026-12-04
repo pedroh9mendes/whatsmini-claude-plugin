@@ -1,7 +1,8 @@
 {
   "name": "whatsmini",
-  "version": "1.0.0",
-  "description": "Whatsmini conecta WhatsApp, Instagram, LinkedIn e CRM em uma única plataforma com automação por IA — envio e recebimento de mensagens, gestão de fluxos de atendimento, agenda, relatórios de uso e integração com o CRM Niveo (GoHighLevel) para contatos, pipelines e automações.",
+  "displayName": "Whatsmini",
+  "version": "1.0.1",
+  "description": "Whatsmini é uma plataforma independente de atendimento multicanal com automação por IA, com suporte a mensageria instantânea, Instagram, LinkedIn e integração com o CRM Niveo (GoHighLevel) para contatos, pipelines e automações. Não é afiliada, endossada ou operada por nenhum provedor de mensageria de terceiros.",
   "author": {
     "name": "Pedro Mendes",
     "url": "https://whatsmini.aledrosistemas.com.br"
@@ -12,5 +13,5 @@
   "documentationUrl": "https://whatsmini.aledrosistemas.com.br/support",
   "privacyPolicyUrl": "https://whatsmini.aledrosistemas.com.br/privacy",
   "termsOfServiceUrl": "https://whatsmini.aledrosistemas.com.br/terms",
-  "keywords": ["whatsapp", "crm", "atendimento", "automacao", "instagram", "linkedin"]
+  "keywords": ["crm", "atendimento", "automacao", "mensageria", "instagram", "linkedin"]
 }
